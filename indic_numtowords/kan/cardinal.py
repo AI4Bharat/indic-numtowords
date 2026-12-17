@@ -145,9 +145,11 @@ def convert(num):
                 for x in range(0, len(temp_str)):
                     word.append(temp_str[x])
             else:
+                new_word = []
                 for x in range(0, len(temp_str)):
                     for y in range(len(word)):
-                        word[y] += temp_str[x] + " "
+                        new_word.append(word[y] + temp_str[x] + " ")
+                word = new_word
 
     for w in range(len(word)):
         word[w] = word[w].strip()
